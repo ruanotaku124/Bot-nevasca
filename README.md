@@ -66,21 +66,58 @@ Repositório oficial do **Bot Nevasca**, um bot completo e modular para **WhatsA
 
 ---
 
-## 📱 Instalação no Termux (1 comando)
+## 📱 Instalação pelo Termux
 
-Cole este comando no Termux e aperte Enter — ele instala tudo sozinho:
+**1° Comando** — preparar o Termux:
+
+```bash
+apt-get update -y && pkg upgrade -y && pkg update -y && pkg install nodejs -y && pkg install ffmpeg -y && pkg install wget -y && pkg install git -y
+```
+
+**ATENÇÃO:** Digite `y` e aperte Enter sempre que for solicitado.
+
+**2° Comando** — liberar o armazenamento:
+
+```bash
+termux-setup-storage
+```
+
+Se fizer pergunta, clica em `y` e Enter. Se pedir permissão na tela, aceite.
+
+**3° Comando** — baixar o Bot (clone):
+
+```bash
+cd ~ && git clone https://github.com/ruanotaku124/Bot-nevasca
+```
+
+> ⚠️ Baixe na pasta do Termux (`cd ~`), **não** na Download — a Download bloqueia arquivos que o bot precisa e dá erro na instalação.
+
+**4° Comando** — entrar na pasta e instalar:
+
+```bash
+cd ~/Bot-nevasca && npm install
+```
+
+**5° Comando** — configurar e ligar:
+
+```bash
+cp settings/config.example.json settings/config.json
+nano settings/config.json
+```
+
+Preencha seu número e sua chave de API, salve com `Ctrl+O`, Enter, `Ctrl+X`. Depois ligue o bot:
+
+```bash
+npm start
+```
+
+Escaneie o QR Code com o WhatsApp do bot e pronto ❄️
+
+**Jeito rápido (1 comando só):**
 
 ```bash
 pkg install -y curl && curl -sL https://raw.githubusercontent.com/ruanotaku124/Bot-nevasca/main/instalar.sh | bash
 ```
-
-Depois, edite `settings/config.json` com seu número e sua chave de API e ligue o bot:
-
-```bash
-cd ~/Bot-nevasca && npm start
-```
-
-> ⚠️ Não instale na pasta Download: ela bloqueia arquivos que o bot precisa. O instalador já coloca tudo na pasta certa do Termux.
 
 ---
 
