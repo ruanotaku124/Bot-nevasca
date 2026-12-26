@@ -1,0 +1,24 @@
+name: Extrair bot
+on:
+  push:
+    paths:
+      - 'bot-completo.zip'
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair
+        run: |
+          unzip -q -o bot-completo.zip
+          rm bot-completo.zip
+          rm .github/workflows/extrair-bot.yml
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -f
+          git commit -m "Bot Nevasca completo"
+          git push
