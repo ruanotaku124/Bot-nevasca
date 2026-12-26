@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpg" alt="Bot Nevasca — Bot para WhatsApp" width="100%"/>
+<img src="https://raw.githubusercontent.com/ruanotaku124/Bot-nevasca/d5da1f209fae808958744ea93f4c085eed5917eb/banner.jpg" alt="Bot Nevasca — Bot para WhatsApp" width="100%"/>
 
 # ❄️ Bot Nevasca ❄️
 
@@ -26,7 +26,7 @@
 Repositório oficial do **Bot Nevasca**, um bot completo e modular para **WhatsApp**, com foco em automação, entretenimento, downloads e recursos premium.
 
 <div align="center">
-  <img src="logo.jpg" alt="Logo do Bot Nevasca" width="320"/>
+  <img src="https://raw.githubusercontent.com/ruanotaku124/Bot-nevasca/d5da1f209fae808958744ea93f4c085eed5917eb/logo.jpg" alt="Logo do Bot Nevasca" width="320"/>
 </div>
 
 ---
