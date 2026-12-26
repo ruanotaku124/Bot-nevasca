@@ -1,7 +1,7 @@
 {
-  "name": "bot-zero",
-  "version": "0.0.1",
-  "description": "🤖 Bot personalizado usando Baileys",
+  "name": "bot-nevasca",
+  "version": "1.0.0",
+  "description": "❄️ Bot Nevasca — bot para WhatsApp com automação, downloads, IA e sistema VIP",
   "author": "tedzinho",
   "license": "MIT",
   "main": "connect.js",

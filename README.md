@@ -6,11 +6,13 @@
 
 ### Bot para WhatsApp — automação, downloads, IA e menu interativo
 
+#### Versão 1.0
+
 <p>
   <img src="https://img.shields.io/badge/WhatsApp-Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Bot"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-00BFFF?style=for-the-badge" alt="Em desenvolvimento"/>
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.0-00BFFF?style=for-the-badge" alt="Versão 1.0"/>
 </p>
 
 **Conectando pessoas, sempre com você 💙**
