@@ -72,7 +72,7 @@ Repositório oficial do **Bot Nevasca**, um bot completo e modular para **WhatsA
 
 Assista ao tutorial de instalação do Bot Nevasca:
 
-https://github.com/ruanotaku124/Bot-nevasca/raw/main/tutorial.mp4
+https://github.com/user-attachments/assets/cf6cdf45-2a6f-4a7f-9fd4-1f59d991e46f
 
 ## 📱 Instalação pelo Termux
 
