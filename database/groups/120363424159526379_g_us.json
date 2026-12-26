@@ -1,0 +1,89 @@
+{
+  "id": "120363424159526379@g.us",
+  "name": "Scraper Requisições",
+  "description": "",
+  "owner": "251028624674829@lid",
+  "creation": 1765277012,
+  "size": 8,
+  "participants": [
+    {
+      "id": "150311708663964@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "190907051679947@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "86234487636005@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "18769476907083@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "216071315415123@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "100030476226726@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "95258532704457@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    },
+    {
+      "id": "251028624674829@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770475982341
+    }
+  ],
+  "admins": [
+    "150311708663964@lid",
+    "190907051679947@lid",
+    "86234487636005@lid",
+    "18769476907083@lid",
+    "216071315415123@lid",
+    "100030476226726@lid",
+    "95258532704457@lid",
+    "251028624674829@lid"
+  ],
+  "memberCount": 8,
+  "adminCount": 8,
+  "settings": {
+    "announce": false,
+    "restrict": false
+  },
+  "lastUpdate": 1770475982341,
+  "eventType": "message_activity",
+  "stats": {
+    "totalMessages": 0,
+    "lastActivity": 1770475982341,
+    "activeMembers": 0
+  }
+}

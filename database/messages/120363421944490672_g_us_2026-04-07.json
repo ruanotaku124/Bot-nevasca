@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ACCFE98B3E8913F25CFD81BBCE3DED49",
+    "from": "120363421944490672@g.us",
+    "participant": "216071315415123@lid",
+    "timestamp": 1775559262363,
+    "type": "text",
+    "content": "Jj",
+    "quoted": false,
+    "mentions": [],
+    "isFromMe": false
+  },
+  {
+    "id": "AC7FA1F11C0B469999C0F905E6391225",
+    "from": "120363421944490672@g.us",
+    "participant": "216071315415123@lid",
+    "timestamp": 1775559262526,
+    "type": "text",
+    "content": "B",
+    "quoted": false,
+    "mentions": [],
+    "isFromMe": false
+  }
+]

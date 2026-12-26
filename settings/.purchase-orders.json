@@ -1,0 +1,45 @@
+{
+  "c0d0f6b4-0067-4420-bbeb-4095c4631137": {
+    "claimToken": "6c1bd5b93eb752e12c0f9d8bb8285332b52ac948267126a8dc7c14c8d84c5d96",
+    "type": "new-key",
+    "sender": "5511999999999@s.whatsapp.net",
+    "createdAt": "2026-12-23T18:07:40.923Z"
+  },
+  "62cb7527-2839-4e31-af43-5f9970c99ebf": {
+    "claimToken": "62ae888decadf5a6ca8473a8d84163ada2c78f7be865b5776868d77b023ce5e7",
+    "type": "recharge",
+    "sender": "5511999999999@s.whatsapp.net",
+    "createdAt": "2026-12-23T18:07:42.237Z"
+  },
+  "6673b2a3-98ac-4155-bf2e-935c025ed8a1": {
+    "claimToken": "3bd76977261e634584797645d5910f507439a2cd4c4dd89d8741ce4d23b1c082",
+    "type": "recharge",
+    "sender": "209724008095828@lid",
+    "paymentId": "197134803178",
+    "createdAt": "2026-12-23T21:22:18.837Z"
+  },
+  "b4525098-9cd7-4f7a-b5a1-6e49060a27af": {
+    "claimToken": "2af7d0d8faca20d6822f72514b24f35d9c80be267d412af6fdaf2381fe58af02",
+    "type": "new-key",
+    "sender": "209724008095828@lid",
+    "paymentId": "196217175153",
+    "createdAt": "2026-12-24T21:52:54.925Z",
+    "from": "120363415314773192@g.us",
+    "quantidade": 300,
+    "status": "pending",
+    "expiresAt": "2026-12-25T17:52:54.603-04:00"
+  },
+  "6f00b1d7-8e92-4a9f-a3fd-18a5a7cc877e": {
+    "claimToken": "3902bedd17a4a9c79b976b43856225d1742c8a88694a9d12032dcec73823ef0d",
+    "type": "new-key",
+    "sender": "209724008095828@lid",
+    "paymentId": "197376295846",
+    "createdAt": "2026-12-24T22:53:57.688Z",
+    "from": "120363415314773192@g.us",
+    "quantidade": 300,
+    "status": "completed",
+    "expiresAt": "2026-12-25T18:53:57.321-04:00",
+    "completedAt": "2026-12-24T22:54:58.684Z",
+    "updatedAt": "2026-12-24T22:54:58.688Z"
+  }
+}

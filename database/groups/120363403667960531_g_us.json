@@ -1,0 +1,749 @@
+{
+  "id": "120363403667960531@g.us",
+  "name": "Dev Community </>",
+  "description": "Comunidade de desenvolvedores e entusiastas em tecnologia\n\n❗ *Leia as regras para evitar punições* ❗\n\nSe for pedir ajuda, seja direto e objetivo: fale a dúvida, tire print dos erros, evite perguntar \"alguém pra me ajudar?\" — apenas diga sua dúvida! Quem souber ajudar, vai ajudar.\n\nDúvidas sem print ou muito superficiais, serão ignoradas, portanto, detalhe tudo sempre!\n\nNão sabe por onde começar a programar? Leia: https://www.tabnews.com.br/maniero/faq-do-programador-perdidao \n\n-\n\n🩺 *Status dos serviços*\n\nhttps://stats.uptimerobot.com/3AwHcHr4Gt\n\n-\n\n✅ *Permitido*\n\n- Ajudar o próximo\n- Discutir sobre tecnologia, programação, IA e afins\n- Mandar conteúdos úteis\n- Memes\n- Zoeira leve, sem ofender\n\n-\n\n❌ *Proibido*\n\n- Ameaças\n- Arrogância\n- Bots neste grupo somente da administração para uso dos Adms — desative os comandos do seu bot nesse grupo\n- Desrespeito\n- Divulgação sem autorização\n- Entrar no PV sem permissão\n- Flood\n- Foto/vídeo/áudio de visu única em pedido de ajuda\n- Futebol, política e religião\n- Gore\n- Marcações à toa\n- Menores de 14 anos\n- Morcegos — não interagem e não ajudam o próximo, só vem aqui por interesses pessoais pra resolver os próprios problemas\n- Pornografia\n- Reclamar que ninguém te ajuda — tenha paciência\n\n-\n\n📢 *Canais*\n\nDev Gui:\nhttps://youtube.com/@devgui_\n\n-\n\n📁 *Bases de bot gratuitas*\n\nTakeshi: \nhttps://github.com/guiireal/takeshi-bot \nTakeshi ZIP direto: https://github.com/guiireal/takeshi-bot/archive/refs/heads/main.zip\n\nJarvis:\nhttps://github.com/Deep-Shadow/jarvis-bot\n\n-\n\n💻 *Hospedagem*\n\nBoresHost:\nhttps://loja.botbores.shop/\n\n-\n\n🤖 *Bots prontos para você alugar*\n\nSpider X:\nhttps://spiderx.com.br\n\n-\n\n🌐 *APIs*\n\nSpider X API:\nhttps://api.spiderx.com.br",
+  "owner": "160774114832469@lid",
+  "creation": 1752593421,
+  "size": 102,
+  "participants": [
+    {
+      "id": "148726211473588@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "65885519786221@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "115775742451874@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "6434280476884@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "68857536487523@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "38784192274667@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "28694861095051@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "118739253076042@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "223553081356314@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "137701500137674@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "150848411816021@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "71356787994862@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "261126059258022@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "233208436252858@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "131302099533859@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "124038655553650@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "30142382481498@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "235016969797654@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "187312650641623@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "6309306990637@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "87532138164345@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "260601989333179@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "163140188782649@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "253876053782776@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "197178224025635@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "187166688862439@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "124236408574079@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "3655688294533@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "83232909463753@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "175471375421578@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "68788665979069@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "201374054805727@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "234523082100909@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "20208358002738@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "202422395900120@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "73388542427239@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "271519544557615@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "24181253112023@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "233981899485271@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "196683933716646@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "183283803504701@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "59979889402051@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "28394129465549@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "76201880215736@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "48498904961130@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "24623433383940@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "36425751900363@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "15973654495416@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "163351011319890@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "77207036768421@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "153034483081395@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "104321098227775@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "188699958636792@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "242962642501806@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "213125286633696@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "160774114832469@lid",
+      "admin": "superadmin",
+      "superAdmin": true,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "89752418164814@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "69140937228325@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "250319804084229@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "49414169206835@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "206540699103286@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "115926234067070@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "215010659799180@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "132894945243190@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "81200668475416@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "274427237392442@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "142370062520347@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "64652511813667@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "168925375500542@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "60473273761916@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "243684247359733@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "111145314689277@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "47790268895311@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "4814859714579@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "24584560631982@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "40853745701111@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "169153595977761@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "271592844222493@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "176347129344094@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "152772573982751@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "186303081611421@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "175527008723001@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "118231859765265@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "200712562700474@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "107829599953012@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "75990873202743@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "195867822809300@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "251358699646995@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "216071315415123@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "189266894303279@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "41786407923949@lid",
+      "admin": "admin",
+      "superAdmin": false,
+      "isAdmin": true,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "228273367814394@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "104935312113749@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "167405527531538@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "99888725491756@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "97332985122992@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "94978923573444@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "156624740212874@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "20320144605247@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "4527549866210@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "103208584237148@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    },
+    {
+      "id": "43298236416224@lid",
+      "admin": null,
+      "superAdmin": false,
+      "isAdmin": false,
+      "joinedAt": 1770476035799
+    }
+  ],
+  "admins": [
+    "223553081356314@lid",
+    "197178224025635@lid",
+    "234523082100909@lid",
+    "15973654495416@lid",
+    "163351011319890@lid",
+    "160774114832469@lid",
+    "168925375500542@lid",
+    "243684247359733@lid",
+    "41786407923949@lid"
+  ],
+  "memberCount": 102,
+  "adminCount": 9,
+  "settings": {
+    "announce": false,
+    "restrict": true,
+    "ephemeralDuration": 0
+  },
+  "lastUpdate": 1770476035799,
+  "eventType": "message_activity",
+  "stats": {
+    "totalMessages": 0,
+    "lastActivity": 1770476035799,
+    "activeMembers": 0
+  }
+}
