@@ -1,9 +1,0 @@
-database/qr/
-database/groups/
-database/grupo/
-database/messages/
-database/ativacao/
-settings/config.json
-settings/.purchase-orders.json
-database/menu/link.json
-.env
