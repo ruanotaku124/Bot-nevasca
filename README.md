@@ -66,6 +66,24 @@ Repositório oficial do **Bot Nevasca**, um bot completo e modular para **WhatsA
 
 ---
 
+## 📱 Instalação no Termux (1 comando)
+
+Cole este comando no Termux e aperte Enter — ele instala tudo sozinho:
+
+```bash
+pkg install -y curl && curl -sL https://raw.githubusercontent.com/ruanotaku124/Bot-nevasca/main/instalar.sh | bash
+```
+
+Depois, edite `settings/config.json` com seu número e sua chave de API e ligue o bot:
+
+```bash
+cd ~/Bot-nevasca && npm start
+```
+
+> ⚠️ Não instale na pasta Download: ela bloqueia arquivos que o bot precisa. O instalador já coloca tudo na pasta certa do Termux.
+
+---
+
 ## 📌 Sobre
 
 - 📍 Brasil
