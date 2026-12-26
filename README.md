@@ -95,7 +95,7 @@ cd /sdcard/Download && git clone https://github.com/ruanotaku124/Bot-nevasca
 **4° Comando** — entrar na pasta e ligar o bot:
 
 ```bash
-cd /sdcard/Download/Bot-nevasca && npm install && npm start
+cd /sdcard/Download/Bot-nevasca && npm install --no-bin-links && npm start
 ```
 
 Escaneie o QR Code com o WhatsApp do bot e pronto ❄️

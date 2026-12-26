@@ -4,7 +4,8 @@ set -e
 echo "❄️ Instalando o Bot Nevasca..."
 pkg update -y
 pkg install -y git nodejs ffmpeg
-cd ~
+termux-setup-storage || true
+cd /sdcard/Download
 if [ -d "Bot-nevasca" ]; then
   echo "Pasta Bot-nevasca ja existe, atualizando..."
   cd Bot-nevasca && git pull
@@ -12,9 +13,5 @@ else
   git clone https://github.com/ruanotaku124/Bot-nevasca
   cd Bot-nevasca
 fi
-npm install
-if [ ! -f settings/config.json ]; then
-  cp settings/config.example.json settings/config.json
-  echo "⚠️ Edite settings/config.json com seu numero e chave de API antes de ligar."
-fi
-echo "✅ Pronto! Para ligar o bot: cd ~/Bot-nevasca && npm start"
+npm install --no-bin-links
+echo "✅ Pronto! Para ligar o bot: cd /sdcard/Download/Bot-nevasca && npm start"
